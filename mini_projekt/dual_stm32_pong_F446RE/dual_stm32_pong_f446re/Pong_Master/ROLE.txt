@@ -1,0 +1,2 @@
+Define this preprocessor symbol for this project: PONG_ROLE_MASTER
+Do not define the other role symbol.

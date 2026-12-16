@@ -1,0 +1,1 @@
+F446ZE port: PA0/ADC1_IN0 -> PA3/ADC1_IN3; USART1 PA9/PA10 -> USART2 PD5/PD6; I2C1 PB8/PB9 unchanged. Added USART2 IRQ handler and NVIC setup.
